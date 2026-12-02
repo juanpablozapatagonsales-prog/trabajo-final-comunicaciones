@@ -1,0 +1,8 @@
+{
+  "name": "trabajo-final-comunicaciones",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
